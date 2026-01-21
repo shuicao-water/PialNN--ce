@@ -1,0 +1,24 @@
+----------------------------
+Start loading dataset ...
+191 train subjects, 41 valid subjects
+rh, inner
+load dataset ...
+⚠️ Skipping subject Fazekas2_0001810368_112049: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0001810368_112049/surf/rh_low_signal_inner.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0001810368_112049/surf/rh.white
+⚠️ Skipping subject Fazekas2_0000042505_104252: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000042505_104252/surf/rh_low_signal_inner.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000042505_104252/surf/rh.white
+⚠️ Skipping subject Fazekas1_0001298153_164754: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas1_0001298153_164754/surf/rh_low_signal_inner.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas1_0001298153_164754/surf/rh.white
+✅ Successfully loaded 188 / 191 subjects.
+⚠️ Skipping subject Fazekas2_0000002220_133339: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000002220_133339/surf/rh_low_signal_inner.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000002220_133339/surf/rh.white
+✅ Successfully loaded 40 / 41 subjects.
+----------------------------
+Start loading model ...
+Finish loading model
+----------------------------
+Start training 100 epochs ...

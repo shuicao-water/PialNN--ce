@@ -1,0 +1,935 @@
+----------------------------
+Start loading dataset ...
+191 train subjects, 41 valid subjects
+lh, inner
+load dataset ...
+⚠️ Skipping subject Fazekas2_0000049581_095449: missing files:
+    - Fazekas2_0000049581_095449/image/brain_high.nii.gz
+    - Fazekas2_0000049581_095449/surf/lh_low_signal_inner.white
+    - Fazekas2_0000049581_095449/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000064581_141207: missing files:
+    - Fazekas0_0000064581_141207/image/brain_high.nii.gz
+    - Fazekas0_0000064581_141207/surf/lh_low_signal_inner.white
+    - Fazekas0_0000064581_141207/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002071926_143939: missing files:
+    - Fazekas2_0002071926_143939/image/brain_high.nii.gz
+    - Fazekas2_0002071926_143939/surf/lh_low_signal_inner.white
+    - Fazekas2_0002071926_143939/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002022561_094239: missing files:
+    - Fazekas2_0002022561_094239/image/brain_high.nii.gz
+    - Fazekas2_0002022561_094239/surf/lh_low_signal_inner.white
+    - Fazekas2_0002022561_094239/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000124147_092552: missing files:
+    - Fazekas2_0000124147_092552/image/brain_high.nii.gz
+    - Fazekas2_0000124147_092552/surf/lh_low_signal_inner.white
+    - Fazekas2_0000124147_092552/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000026398_091443: missing files:
+    - Fazekas1_0000026398_091443/image/brain_high.nii.gz
+    - Fazekas1_0000026398_091443/surf/lh_low_signal_inner.white
+    - Fazekas1_0000026398_091443/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002052492_153328: missing files:
+    - Fazekas0_0002052492_153328/image/brain_high.nii.gz
+    - Fazekas0_0002052492_153328/surf/lh_low_signal_inner.white
+    - Fazekas0_0002052492_153328/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000266997_130825: missing files:
+    - Fazekas0_0000266997_130825/image/brain_high.nii.gz
+    - Fazekas0_0000266997_130825/surf/lh_low_signal_inner.white
+    - Fazekas0_0000266997_130825/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000134166_100828: missing files:
+    - Fazekas0_0000134166_100828/image/brain_high.nii.gz
+    - Fazekas0_0000134166_100828/surf/lh_low_signal_inner.white
+    - Fazekas0_0000134166_100828/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001810368_112049: missing files:
+    - Fazekas2_0001810368_112049/image/brain_high.nii.gz
+    - Fazekas2_0001810368_112049/surf/lh_low_signal_inner.white
+    - Fazekas2_0001810368_112049/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001662784_165943: missing files:
+    - Fazekas2_0001662784_165943/image/brain_high.nii.gz
+    - Fazekas2_0001662784_165943/surf/lh_low_signal_inner.white
+    - Fazekas2_0001662784_165943/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001854797_132820: missing files:
+    - Fazekas1_0001854797_132820/image/brain_high.nii.gz
+    - Fazekas1_0001854797_132820/surf/lh_low_signal_inner.white
+    - Fazekas1_0001854797_132820/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001815740_132557: missing files:
+    - Fazekas2_0001815740_132557/image/brain_high.nii.gz
+    - Fazekas2_0001815740_132557/surf/lh_low_signal_inner.white
+    - Fazekas2_0001815740_132557/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000078843_081749: missing files:
+    - Fazekas2_0000078843_081749/image/brain_high.nii.gz
+    - Fazekas2_0000078843_081749/surf/lh_low_signal_inner.white
+    - Fazekas2_0000078843_081749/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000370740_154045: missing files:
+    - Fazekas1_0000370740_154045/image/brain_high.nii.gz
+    - Fazekas1_0000370740_154045/surf/lh_low_signal_inner.white
+    - Fazekas1_0000370740_154045/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000100556_135235: missing files:
+    - Fazekas1_0000100556_135235/image/brain_high.nii.gz
+    - Fazekas1_0000100556_135235/surf/lh_low_signal_inner.white
+    - Fazekas1_0000100556_135235/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002056618_133517: missing files:
+    - Fazekas0_0002056618_133517/image/brain_high.nii.gz
+    - Fazekas0_0002056618_133517/surf/lh_low_signal_inner.white
+    - Fazekas0_0002056618_133517/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001750053_092056: missing files:
+    - Fazekas0_0001750053_092056/image/brain_high.nii.gz
+    - Fazekas0_0001750053_092056/surf/lh_low_signal_inner.white
+    - Fazekas0_0001750053_092056/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000476661_085107: missing files:
+    - Fazekas1_0000476661_085107/image/brain_high.nii.gz
+    - Fazekas1_0000476661_085107/surf/lh_low_signal_inner.white
+    - Fazekas1_0000476661_085107/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001292518_145554: missing files:
+    - Fazekas1_0001292518_145554/image/brain_high.nii.gz
+    - Fazekas1_0001292518_145554/surf/lh_low_signal_inner.white
+    - Fazekas1_0001292518_145554/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002061469_142110: missing files:
+    - Fazekas1_0002061469_142110/image/brain_high.nii.gz
+    - Fazekas1_0002061469_142110/surf/lh_low_signal_inner.white
+    - Fazekas1_0002061469_142110/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001033560_142337: missing files:
+    - Fazekas1_0001033560_142337/image/brain_high.nii.gz
+    - Fazekas1_0001033560_142337/surf/lh_low_signal_inner.white
+    - Fazekas1_0001033560_142337/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000664940_161154: missing files:
+    - Fazekas2_0000664940_161154/image/brain_high.nii.gz
+    - Fazekas2_0000664940_161154/surf/lh_low_signal_inner.white
+    - Fazekas2_0000664940_161154/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001684129_081023: missing files:
+    - Fazekas0_0001684129_081023/image/brain_high.nii.gz
+    - Fazekas0_0001684129_081023/surf/lh_low_signal_inner.white
+    - Fazekas0_0001684129_081023/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000169411_095214: missing files:
+    - Fazekas1_0000169411_095214/image/brain_high.nii.gz
+    - Fazekas1_0000169411_095214/surf/lh_low_signal_inner.white
+    - Fazekas1_0000169411_095214/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001925862_090317: missing files:
+    - Fazekas2_0001925862_090317/image/brain_high.nii.gz
+    - Fazekas2_0001925862_090317/surf/lh_low_signal_inner.white
+    - Fazekas2_0001925862_090317/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000915374_142550: missing files:
+    - Fazekas2_0000915374_142550/image/brain_high.nii.gz
+    - Fazekas2_0000915374_142550/surf/lh_low_signal_inner.white
+    - Fazekas2_0000915374_142550/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000511627_093801: missing files:
+    - Fazekas2_0000511627_093801/image/brain_high.nii.gz
+    - Fazekas2_0000511627_093801/surf/lh_low_signal_inner.white
+    - Fazekas2_0000511627_093801/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001591768_133826: missing files:
+    - Fazekas1_0001591768_133826/image/brain_high.nii.gz
+    - Fazekas1_0001591768_133826/surf/lh_low_signal_inner.white
+    - Fazekas1_0001591768_133826/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001537426_111855: missing files:
+    - Fazekas2_0001537426_111855/image/brain_high.nii.gz
+    - Fazekas2_0001537426_111855/surf/lh_low_signal_inner.white
+    - Fazekas2_0001537426_111855/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001032214_091456: missing files:
+    - Fazekas2_0001032214_091456/image/brain_high.nii.gz
+    - Fazekas2_0001032214_091456/surf/lh_low_signal_inner.white
+    - Fazekas2_0001032214_091456/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002083962_134521: missing files:
+    - Fazekas1_0002083962_134521/image/brain_high.nii.gz
+    - Fazekas1_0002083962_134521/surf/lh_low_signal_inner.white
+    - Fazekas1_0002083962_134521/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001915181_132152: missing files:
+    - Fazekas2_0001915181_132152/image/brain_high.nii.gz
+    - Fazekas2_0001915181_132152/surf/lh_low_signal_inner.white
+    - Fazekas2_0001915181_132152/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002006102_170717: missing files:
+    - Fazekas0_0002006102_170717/image/brain_high.nii.gz
+    - Fazekas0_0002006102_170717/surf/lh_low_signal_inner.white
+    - Fazekas0_0002006102_170717/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001345256_132922: missing files:
+    - Fazekas0_0001345256_132922/image/brain_high.nii.gz
+    - Fazekas0_0001345256_132922/surf/lh_low_signal_inner.white
+    - Fazekas0_0001345256_132922/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001043029_110617: missing files:
+    - Fazekas1_0001043029_110617/image/brain_high.nii.gz
+    - Fazekas1_0001043029_110617/surf/lh_low_signal_inner.white
+    - Fazekas1_0001043029_110617/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002056948_132940: missing files:
+    - Fazekas1_0002056948_132940/image/brain_high.nii.gz
+    - Fazekas1_0002056948_132940/surf/lh_low_signal_inner.white
+    - Fazekas1_0002056948_132940/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002055419_132806: missing files:
+    - Fazekas0_0002055419_132806/image/brain_high.nii.gz
+    - Fazekas0_0002055419_132806/surf/lh_low_signal_inner.white
+    - Fazekas0_0002055419_132806/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001075151_155135: missing files:
+    - Fazekas0_0001075151_155135/image/brain_high.nii.gz
+    - Fazekas0_0001075151_155135/surf/lh_low_signal_inner.white
+    - Fazekas0_0001075151_155135/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000455328_084430: missing files:
+    - Fazekas1_0000455328_084430/image/brain_high.nii.gz
+    - Fazekas1_0000455328_084430/surf/lh_low_signal_inner.white
+    - Fazekas1_0000455328_084430/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002051215_130604: missing files:
+    - Fazekas1_0002051215_130604/image/brain_high.nii.gz
+    - Fazekas1_0002051215_130604/surf/lh_low_signal_inner.white
+    - Fazekas1_0002051215_130604/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000968850_154752: missing files:
+    - Fazekas2_0000968850_154752/image/brain_high.nii.gz
+    - Fazekas2_0000968850_154752/surf/lh_low_signal_inner.white
+    - Fazekas2_0000968850_154752/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002026054_082944: missing files:
+    - Fazekas1_0002026054_082944/image/brain_high.nii.gz
+    - Fazekas1_0002026054_082944/surf/lh_low_signal_inner.white
+    - Fazekas1_0002026054_082944/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001017851_145055: missing files:
+    - Fazekas0_0001017851_145055/image/brain_high.nii.gz
+    - Fazekas0_0001017851_145055/surf/lh_low_signal_inner.white
+    - Fazekas0_0001017851_145055/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001547143_100832: missing files:
+    - Fazekas2_0001547143_100832/image/brain_high.nii.gz
+    - Fazekas2_0001547143_100832/surf/lh_low_signal_inner.white
+    - Fazekas2_0001547143_100832/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002049792_135056: missing files:
+    - Fazekas0_0002049792_135056/image/brain_high.nii.gz
+    - Fazekas0_0002049792_135056/surf/lh_low_signal_inner.white
+    - Fazekas0_0002049792_135056/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000404168_120225: missing files:
+    - Fazekas2_0000404168_120225/image/brain_high.nii.gz
+    - Fazekas2_0000404168_120225/surf/lh_low_signal_inner.white
+    - Fazekas2_0000404168_120225/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002073849_163015: missing files:
+    - Fazekas2_0002073849_163015/image/brain_high.nii.gz
+    - Fazekas2_0002073849_163015/surf/lh_low_signal_inner.white
+    - Fazekas2_0002073849_163015/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002030734_080347: missing files:
+    - Fazekas0_0002030734_080347/image/brain_high.nii.gz
+    - Fazekas0_0002030734_080347/surf/lh_low_signal_inner.white
+    - Fazekas0_0002030734_080347/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000061918_141332: missing files:
+    - Fazekas0_0000061918_141332/image/brain_high.nii.gz
+    - Fazekas0_0000061918_141332/surf/lh_low_signal_inner.white
+    - Fazekas0_0000061918_141332/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001646490_090656: missing files:
+    - Fazekas1_0001646490_090656/image/brain_high.nii.gz
+    - Fazekas1_0001646490_090656/surf/lh_low_signal_inner.white
+    - Fazekas1_0001646490_090656/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001496600_133015: missing files:
+    - Fazekas0_0001496600_133015/image/brain_high.nii.gz
+    - Fazekas0_0001496600_133015/surf/lh_low_signal_inner.white
+    - Fazekas0_0001496600_133015/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001991532_133614: missing files:
+    - Fazekas0_0001991532_133614/image/brain_high.nii.gz
+    - Fazekas0_0001991532_133614/surf/lh_low_signal_inner.white
+    - Fazekas0_0001991532_133614/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002036210_152928: missing files:
+    - Fazekas2_0002036210_152928/image/brain_high.nii.gz
+    - Fazekas2_0002036210_152928/surf/lh_low_signal_inner.white
+    - Fazekas2_0002036210_152928/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002007817_155920: missing files:
+    - Fazekas0_0002007817_155920/image/brain_high.nii.gz
+    - Fazekas0_0002007817_155920/surf/lh_low_signal_inner.white
+    - Fazekas0_0002007817_155920/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000812348_144128: missing files:
+    - Fazekas1_0000812348_144128/image/brain_high.nii.gz
+    - Fazekas1_0000812348_144128/surf/lh_low_signal_inner.white
+    - Fazekas1_0000812348_144128/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000182510_134656: missing files:
+    - Fazekas2_0000182510_134656/image/brain_high.nii.gz
+    - Fazekas2_0000182510_134656/surf/lh_low_signal_inner.white
+    - Fazekas2_0000182510_134656/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001915096_084351: missing files:
+    - Fazekas1_0001915096_084351/image/brain_high.nii.gz
+    - Fazekas1_0001915096_084351/surf/lh_low_signal_inner.white
+    - Fazekas1_0001915096_084351/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001101295_153503: missing files:
+    - Fazekas0_0001101295_153503/image/brain_high.nii.gz
+    - Fazekas0_0001101295_153503/surf/lh_low_signal_inner.white
+    - Fazekas0_0001101295_153503/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002024246_170204: missing files:
+    - Fazekas2_0002024246_170204/image/brain_high.nii.gz
+    - Fazekas2_0002024246_170204/surf/lh_low_signal_inner.white
+    - Fazekas2_0002024246_170204/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002025783_101151: missing files:
+    - Fazekas2_0002025783_101151/image/brain_high.nii.gz
+    - Fazekas2_0002025783_101151/surf/lh_low_signal_inner.white
+    - Fazekas2_0002025783_101151/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000064278_162217: missing files:
+    - Fazekas0_0000064278_162217/image/brain_high.nii.gz
+    - Fazekas0_0000064278_162217/surf/lh_low_signal_inner.white
+    - Fazekas0_0000064278_162217/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001357409_165453: missing files:
+    - Fazekas1_0001357409_165453/image/brain_high.nii.gz
+    - Fazekas1_0001357409_165453/surf/lh_low_signal_inner.white
+    - Fazekas1_0001357409_165453/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001391489_140819: missing files:
+    - Fazekas2_0001391489_140819/image/brain_high.nii.gz
+    - Fazekas2_0001391489_140819/surf/lh_low_signal_inner.white
+    - Fazekas2_0001391489_140819/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002065681_104709: missing files:
+    - Fazekas2_0002065681_104709/image/brain_high.nii.gz
+    - Fazekas2_0002065681_104709/surf/lh_low_signal_inner.white
+    - Fazekas2_0002065681_104709/surf/lh.white
+⚠️ Skipping subject Fazekas2_8000674168_084259: missing files:
+    - Fazekas2_8000674168_084259/image/brain_high.nii.gz
+    - Fazekas2_8000674168_084259/surf/lh_low_signal_inner.white
+    - Fazekas2_8000674168_084259/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002048105_140643: missing files:
+    - Fazekas2_0002048105_140643/image/brain_high.nii.gz
+    - Fazekas2_0002048105_140643/surf/lh_low_signal_inner.white
+    - Fazekas2_0002048105_140643/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000096196_163301: missing files:
+    - Fazekas1_0000096196_163301/image/brain_high.nii.gz
+    - Fazekas1_0000096196_163301/surf/lh_low_signal_inner.white
+    - Fazekas1_0000096196_163301/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001750731_153005: missing files:
+    - Fazekas0_0001750731_153005/image/brain_high.nii.gz
+    - Fazekas0_0001750731_153005/surf/lh_low_signal_inner.white
+    - Fazekas0_0001750731_153005/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001948606_081337: missing files:
+    - Fazekas2_0001948606_081337/image/brain_high.nii.gz
+    - Fazekas2_0001948606_081337/surf/lh_low_signal_inner.white
+    - Fazekas2_0001948606_081337/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000134508_083750: missing files:
+    - Fazekas1_0000134508_083750/image/brain_high.nii.gz
+    - Fazekas1_0000134508_083750/surf/lh_low_signal_inner.white
+    - Fazekas1_0000134508_083750/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000073384_082724: missing files:
+    - Fazekas1_0000073384_082724/image/brain_high.nii.gz
+    - Fazekas1_0000073384_082724/surf/lh_low_signal_inner.white
+    - Fazekas1_0000073384_082724/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000913667_165320: missing files:
+    - Fazekas0_0000913667_165320/image/brain_high.nii.gz
+    - Fazekas0_0000913667_165320/surf/lh_low_signal_inner.white
+    - Fazekas0_0000913667_165320/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002003486_082758: missing files:
+    - Fazekas2_0002003486_082758/image/brain_high.nii.gz
+    - Fazekas2_0002003486_082758/surf/lh_low_signal_inner.white
+    - Fazekas2_0002003486_082758/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000042505_104252: missing files:
+    - Fazekas2_0000042505_104252/image/brain_high.nii.gz
+    - Fazekas2_0000042505_104252/surf/lh_low_signal_inner.white
+    - Fazekas2_0000042505_104252/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000018167_154938: missing files:
+    - Fazekas2_0000018167_154938/image/brain_high.nii.gz
+    - Fazekas2_0000018167_154938/surf/lh_low_signal_inner.white
+    - Fazekas2_0000018167_154938/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000724630_112729: missing files:
+    - Fazekas0_0000724630_112729/image/brain_high.nii.gz
+    - Fazekas0_0000724630_112729/surf/lh_low_signal_inner.white
+    - Fazekas0_0000724630_112729/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002025262_164019: missing files:
+    - Fazekas0_0002025262_164019/image/brain_high.nii.gz
+    - Fazekas0_0002025262_164019/surf/lh_low_signal_inner.white
+    - Fazekas0_0002025262_164019/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001989709_115654: missing files:
+    - Fazekas0_0001989709_115654/image/brain_high.nii.gz
+    - Fazekas0_0001989709_115654/surf/lh_low_signal_inner.white
+    - Fazekas0_0001989709_115654/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000606203_100852: missing files:
+    - Fazekas1_0000606203_100852/image/brain_high.nii.gz
+    - Fazekas1_0000606203_100852/surf/lh_low_signal_inner.white
+    - Fazekas1_0000606203_100852/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001569975_081608: missing files:
+    - Fazekas2_0001569975_081608/image/brain_high.nii.gz
+    - Fazekas2_0001569975_081608/surf/lh_low_signal_inner.white
+    - Fazekas2_0001569975_081608/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000156635_080703: missing files:
+    - Fazekas2_0000156635_080703/image/brain_high.nii.gz
+    - Fazekas2_0000156635_080703/surf/lh_low_signal_inner.white
+    - Fazekas2_0000156635_080703/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000315452_105243: missing files:
+    - Fazekas2_0000315452_105243/image/brain_high.nii.gz
+    - Fazekas2_0000315452_105243/surf/lh_low_signal_inner.white
+    - Fazekas2_0000315452_105243/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000353031_141642: missing files:
+    - Fazekas2_0000353031_141642/image/brain_high.nii.gz
+    - Fazekas2_0000353031_141642/surf/lh_low_signal_inner.white
+    - Fazekas2_0000353031_141642/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002064261_135152: missing files:
+    - Fazekas0_0002064261_135152/image/brain_high.nii.gz
+    - Fazekas0_0002064261_135152/surf/lh_low_signal_inner.white
+    - Fazekas0_0002064261_135152/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000309829_154221: missing files:
+    - Fazekas0_0000309829_154221/image/brain_high.nii.gz
+    - Fazekas0_0000309829_154221/surf/lh_low_signal_inner.white
+    - Fazekas0_0000309829_154221/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002030220_142846: missing files:
+    - Fazekas0_0002030220_142846/image/brain_high.nii.gz
+    - Fazekas0_0002030220_142846/surf/lh_low_signal_inner.white
+    - Fazekas0_0002030220_142846/surf/lh.white
+⚠️ Skipping subject Fazekas0_8000662996_090209: missing files:
+    - Fazekas0_8000662996_090209/image/brain_high.nii.gz
+    - Fazekas0_8000662996_090209/surf/lh_low_signal_inner.white
+    - Fazekas0_8000662996_090209/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000141486_165734: missing files:
+    - Fazekas0_0000141486_165734/image/brain_high.nii.gz
+    - Fazekas0_0000141486_165734/surf/lh_low_signal_inner.white
+    - Fazekas0_0000141486_165734/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000964663_075506: missing files:
+    - Fazekas0_0000964663_075506/image/brain_high.nii.gz
+    - Fazekas0_0000964663_075506/surf/lh_low_signal_inner.white
+    - Fazekas0_0000964663_075506/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002085379_110057: missing files:
+    - Fazekas2_0002085379_110057/image/brain_high.nii.gz
+    - Fazekas2_0002085379_110057/surf/lh_low_signal_inner.white
+    - Fazekas2_0002085379_110057/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001587374_152557: missing files:
+    - Fazekas0_0001587374_152557/image/brain_high.nii.gz
+    - Fazekas0_0001587374_152557/surf/lh_low_signal_inner.white
+    - Fazekas0_0001587374_152557/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002076199_140952: missing files:
+    - Fazekas1_0002076199_140952/image/brain_high.nii.gz
+    - Fazekas1_0002076199_140952/surf/lh_low_signal_inner.white
+    - Fazekas1_0002076199_140952/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001298153_164754: missing files:
+    - Fazekas1_0001298153_164754/image/brain_high.nii.gz
+    - Fazekas1_0001298153_164754/surf/lh_low_signal_inner.white
+    - Fazekas1_0001298153_164754/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000032131_091613: missing files:
+    - Fazekas2_0000032131_091613/image/brain_high.nii.gz
+    - Fazekas2_0000032131_091613/surf/lh_low_signal_inner.white
+    - Fazekas2_0000032131_091613/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000024533_095227: missing files:
+    - Fazekas2_0000024533_095227/image/brain_high.nii.gz
+    - Fazekas2_0000024533_095227/surf/lh_low_signal_inner.white
+    - Fazekas2_0000024533_095227/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002045250_111739: missing files:
+    - Fazekas0_0002045250_111739/image/brain_high.nii.gz
+    - Fazekas0_0002045250_111739/surf/lh_low_signal_inner.white
+    - Fazekas0_0002045250_111739/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000770158_091356: missing files:
+    - Fazekas1_0000770158_091356/image/brain_high.nii.gz
+    - Fazekas1_0000770158_091356/surf/lh_low_signal_inner.white
+    - Fazekas1_0000770158_091356/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002044431_082400: missing files:
+    - Fazekas1_0002044431_082400/image/brain_high.nii.gz
+    - Fazekas1_0002044431_082400/surf/lh_low_signal_inner.white
+    - Fazekas1_0002044431_082400/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000061496_153908: missing files:
+    - Fazekas1_0000061496_153908/image/brain_high.nii.gz
+    - Fazekas1_0000061496_153908/surf/lh_low_signal_inner.white
+    - Fazekas1_0000061496_153908/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000190950_100844: missing files:
+    - Fazekas2_0000190950_100844/image/brain_high.nii.gz
+    - Fazekas2_0000190950_100844/surf/lh_low_signal_inner.white
+    - Fazekas2_0000190950_100844/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002081482_104035: missing files:
+    - Fazekas2_0002081482_104035/image/brain_high.nii.gz
+    - Fazekas2_0002081482_104035/surf/lh_low_signal_inner.white
+    - Fazekas2_0002081482_104035/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000425146_113645: missing files:
+    - Fazekas2_0000425146_113645/image/brain_high.nii.gz
+    - Fazekas2_0000425146_113645/surf/lh_low_signal_inner.white
+    - Fazekas2_0000425146_113645/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002062326_083632: missing files:
+    - Fazekas2_0002062326_083632/image/brain_high.nii.gz
+    - Fazekas2_0002062326_083632/surf/lh_low_signal_inner.white
+    - Fazekas2_0002062326_083632/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000680601_162442: missing files:
+    - Fazekas0_0000680601_162442/image/brain_high.nii.gz
+    - Fazekas0_0000680601_162442/surf/lh_low_signal_inner.white
+    - Fazekas0_0000680601_162442/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000644985_163552: missing files:
+    - Fazekas2_0000644985_163552/image/brain_high.nii.gz
+    - Fazekas2_0000644985_163552/surf/lh_low_signal_inner.white
+    - Fazekas2_0000644985_163552/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002047479_145315: missing files:
+    - Fazekas0_0002047479_145315/image/brain_high.nii.gz
+    - Fazekas0_0002047479_145315/surf/lh_low_signal_inner.white
+    - Fazekas0_0002047479_145315/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002037868_141352: missing files:
+    - Fazekas2_0002037868_141352/image/brain_high.nii.gz
+    - Fazekas2_0002037868_141352/surf/lh_low_signal_inner.white
+    - Fazekas2_0002037868_141352/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002055058_084241: missing files:
+    - Fazekas0_0002055058_084241/image/brain_high.nii.gz
+    - Fazekas0_0002055058_084241/surf/lh_low_signal_inner.white
+    - Fazekas0_0002055058_084241/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000289664_142609: missing files:
+    - Fazekas1_0000289664_142609/image/brain_high.nii.gz
+    - Fazekas1_0000289664_142609/surf/lh_low_signal_inner.white
+    - Fazekas1_0000289664_142609/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001117117_080737: missing files:
+    - Fazekas0_0001117117_080737/image/brain_high.nii.gz
+    - Fazekas0_0001117117_080737/surf/lh_low_signal_inner.white
+    - Fazekas0_0001117117_080737/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002068625_145910: missing files:
+    - Fazekas1_0002068625_145910/image/brain_high.nii.gz
+    - Fazekas1_0002068625_145910/surf/lh_low_signal_inner.white
+    - Fazekas1_0002068625_145910/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002060693_140517: missing files:
+    - Fazekas2_0002060693_140517/image/brain_high.nii.gz
+    - Fazekas2_0002060693_140517/surf/lh_low_signal_inner.white
+    - Fazekas2_0002060693_140517/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002051895_140141: missing files:
+    - Fazekas2_0002051895_140141/image/brain_high.nii.gz
+    - Fazekas2_0002051895_140141/surf/lh_low_signal_inner.white
+    - Fazekas2_0002051895_140141/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001139360_084047: missing files:
+    - Fazekas2_0001139360_084047/image/brain_high.nii.gz
+    - Fazekas2_0001139360_084047/surf/lh_low_signal_inner.white
+    - Fazekas2_0001139360_084047/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000789535_145724: missing files:
+    - Fazekas0_0000789535_145724/image/brain_high.nii.gz
+    - Fazekas0_0000789535_145724/surf/lh_low_signal_inner.white
+    - Fazekas0_0000789535_145724/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001393900_132809: missing files:
+    - Fazekas1_0001393900_132809/image/brain_high.nii.gz
+    - Fazekas1_0001393900_132809/surf/lh_low_signal_inner.white
+    - Fazekas1_0001393900_132809/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001334134_100213: missing files:
+    - Fazekas1_0001334134_100213/image/brain_high.nii.gz
+    - Fazekas1_0001334134_100213/surf/lh_low_signal_inner.white
+    - Fazekas1_0001334134_100213/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001043618_110340: missing files:
+    - Fazekas0_0001043618_110340/image/brain_high.nii.gz
+    - Fazekas0_0001043618_110340/surf/lh_low_signal_inner.white
+    - Fazekas0_0001043618_110340/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000650084_094255: missing files:
+    - Fazekas1_0000650084_094255/image/brain_high.nii.gz
+    - Fazekas1_0000650084_094255/surf/lh_low_signal_inner.white
+    - Fazekas1_0000650084_094255/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002044211_132049: missing files:
+    - Fazekas2_0002044211_132049/image/brain_high.nii.gz
+    - Fazekas2_0002044211_132049/surf/lh_low_signal_inner.white
+    - Fazekas2_0002044211_132049/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001994952_145344: missing files:
+    - Fazekas1_0001994952_145344/image/brain_high.nii.gz
+    - Fazekas1_0001994952_145344/surf/lh_low_signal_inner.white
+    - Fazekas1_0001994952_145344/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000681867_130743: missing files:
+    - Fazekas1_0000681867_130743/image/brain_high.nii.gz
+    - Fazekas1_0000681867_130743/surf/lh_low_signal_inner.white
+    - Fazekas1_0000681867_130743/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000036440_084042: missing files:
+    - Fazekas0_0000036440_084042/image/brain_high.nii.gz
+    - Fazekas0_0000036440_084042/surf/lh_low_signal_inner.white
+    - Fazekas0_0000036440_084042/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002073047_131231: missing files:
+    - Fazekas1_0002073047_131231/image/brain_high.nii.gz
+    - Fazekas1_0002073047_131231/surf/lh_low_signal_inner.white
+    - Fazekas1_0002073047_131231/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000670025_092425: missing files:
+    - Fazekas2_0000670025_092425/image/brain_high.nii.gz
+    - Fazekas2_0000670025_092425/surf/lh_low_signal_inner.white
+    - Fazekas2_0000670025_092425/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001983451_160735: missing files:
+    - Fazekas2_0001983451_160735/image/brain_high.nii.gz
+    - Fazekas2_0001983451_160735/surf/lh_low_signal_inner.white
+    - Fazekas2_0001983451_160735/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001202512_151421: missing files:
+    - Fazekas2_0001202512_151421/image/brain_high.nii.gz
+    - Fazekas2_0001202512_151421/surf/lh_low_signal_inner.white
+    - Fazekas2_0001202512_151421/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001233758_100751: missing files:
+    - Fazekas2_0001233758_100751/image/brain_high.nii.gz
+    - Fazekas2_0001233758_100751/surf/lh_low_signal_inner.white
+    - Fazekas2_0001233758_100751/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001989831_081948: missing files:
+    - Fazekas2_0001989831_081948/image/brain_high.nii.gz
+    - Fazekas2_0001989831_081948/surf/lh_low_signal_inner.white
+    - Fazekas2_0001989831_081948/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002070436_144129: missing files:
+    - Fazekas1_0002070436_144129/image/brain_high.nii.gz
+    - Fazekas1_0002070436_144129/surf/lh_low_signal_inner.white
+    - Fazekas1_0002070436_144129/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000951466_153522: missing files:
+    - Fazekas0_0000951466_153522/image/brain_high.nii.gz
+    - Fazekas0_0000951466_153522/surf/lh_low_signal_inner.white
+    - Fazekas0_0000951466_153522/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000050929_160334: missing files:
+    - Fazekas0_0000050929_160334/image/brain_high.nii.gz
+    - Fazekas0_0000050929_160334/surf/lh_low_signal_inner.white
+    - Fazekas0_0000050929_160334/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002004190_160150: missing files:
+    - Fazekas0_0002004190_160150/image/brain_high.nii.gz
+    - Fazekas0_0002004190_160150/surf/lh_low_signal_inner.white
+    - Fazekas0_0002004190_160150/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002058111_135619: missing files:
+    - Fazekas2_0002058111_135619/image/brain_high.nii.gz
+    - Fazekas2_0002058111_135619/surf/lh_low_signal_inner.white
+    - Fazekas2_0002058111_135619/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001152819_084358: missing files:
+    - Fazekas2_0001152819_084358/image/brain_high.nii.gz
+    - Fazekas2_0001152819_084358/surf/lh_low_signal_inner.white
+    - Fazekas2_0001152819_084358/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000056570_161328: missing files:
+    - Fazekas1_0000056570_161328/image/brain_high.nii.gz
+    - Fazekas1_0000056570_161328/surf/lh_low_signal_inner.white
+    - Fazekas1_0000056570_161328/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002070117_145422: missing files:
+    - Fazekas1_0002070117_145422/image/brain_high.nii.gz
+    - Fazekas1_0002070117_145422/surf/lh_low_signal_inner.white
+    - Fazekas1_0002070117_145422/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001990004_082522: missing files:
+    - Fazekas2_0001990004_082522/image/brain_high.nii.gz
+    - Fazekas2_0001990004_082522/surf/lh_low_signal_inner.white
+    - Fazekas2_0001990004_082522/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002011912_085126: missing files:
+    - Fazekas2_0002011912_085126/image/brain_high.nii.gz
+    - Fazekas2_0002011912_085126/surf/lh_low_signal_inner.white
+    - Fazekas2_0002011912_085126/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001988900_095816: missing files:
+    - Fazekas2_0001988900_095816/image/brain_high.nii.gz
+    - Fazekas2_0001988900_095816/surf/lh_low_signal_inner.white
+    - Fazekas2_0001988900_095816/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000920204_135835: missing files:
+    - Fazekas0_0000920204_135835/image/brain_high.nii.gz
+    - Fazekas0_0000920204_135835/surf/lh_low_signal_inner.white
+    - Fazekas0_0000920204_135835/surf/lh.white
+⚠️ Skipping subject Fazekas2_10057272_080956: missing files:
+    - Fazekas2_10057272_080956/image/brain_high.nii.gz
+    - Fazekas2_10057272_080956/surf/lh_low_signal_inner.white
+    - Fazekas2_10057272_080956/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001896793_103133: missing files:
+    - Fazekas2_0001896793_103133/image/brain_high.nii.gz
+    - Fazekas2_0001896793_103133/surf/lh_low_signal_inner.white
+    - Fazekas2_0001896793_103133/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000990796_143956: missing files:
+    - Fazekas1_0000990796_143956/image/brain_high.nii.gz
+    - Fazekas1_0000990796_143956/surf/lh_low_signal_inner.white
+    - Fazekas1_0000990796_143956/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001148119_084011: missing files:
+    - Fazekas1_0001148119_084011/image/brain_high.nii.gz
+    - Fazekas1_0001148119_084011/surf/lh_low_signal_inner.white
+    - Fazekas1_0001148119_084011/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002055211_132504: missing files:
+    - Fazekas1_0002055211_132504/image/brain_high.nii.gz
+    - Fazekas1_0002055211_132504/surf/lh_low_signal_inner.white
+    - Fazekas1_0002055211_132504/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002079470_102130: missing files:
+    - Fazekas1_0002079470_102130/image/brain_high.nii.gz
+    - Fazekas1_0002079470_102130/surf/lh_low_signal_inner.white
+    - Fazekas1_0002079470_102130/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001068733_115217: missing files:
+    - Fazekas2_0001068733_115217/image/brain_high.nii.gz
+    - Fazekas2_0001068733_115217/surf/lh_low_signal_inner.white
+    - Fazekas2_0001068733_115217/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000860139_102831: missing files:
+    - Fazekas2_0000860139_102831/image/brain_high.nii.gz
+    - Fazekas2_0000860139_102831/surf/lh_low_signal_inner.white
+    - Fazekas2_0000860139_102831/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002031891_131501: missing files:
+    - Fazekas1_0002031891_131501/image/brain_high.nii.gz
+    - Fazekas1_0002031891_131501/surf/lh_low_signal_inner.white
+    - Fazekas1_0002031891_131501/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000358435_105618: missing files:
+    - Fazekas1_0000358435_105618/image/brain_high.nii.gz
+    - Fazekas1_0000358435_105618/surf/lh_low_signal_inner.white
+    - Fazekas1_0000358435_105618/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001997702_092429: missing files:
+    - Fazekas1_0001997702_092429/image/brain_high.nii.gz
+    - Fazekas1_0001997702_092429/surf/lh_low_signal_inner.white
+    - Fazekas1_0001997702_092429/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001700280_144347: missing files:
+    - Fazekas2_0001700280_144347/image/brain_high.nii.gz
+    - Fazekas2_0001700280_144347/surf/lh_low_signal_inner.white
+    - Fazekas2_0001700280_144347/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001464760_133814: missing files:
+    - Fazekas2_0001464760_133814/image/brain_high.nii.gz
+    - Fazekas2_0001464760_133814/surf/lh_low_signal_inner.white
+    - Fazekas2_0001464760_133814/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001812623_090508: missing files:
+    - Fazekas1_0001812623_090508/image/brain_high.nii.gz
+    - Fazekas1_0001812623_090508/surf/lh_low_signal_inner.white
+    - Fazekas1_0001812623_090508/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001998554_144141: missing files:
+    - Fazekas0_0001998554_144141/image/brain_high.nii.gz
+    - Fazekas0_0001998554_144141/surf/lh_low_signal_inner.white
+    - Fazekas0_0001998554_144141/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001084345_152157: missing files:
+    - Fazekas0_0001084345_152157/image/brain_high.nii.gz
+    - Fazekas0_0001084345_152157/surf/lh_low_signal_inner.white
+    - Fazekas0_0001084345_152157/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001566136_082200: missing files:
+    - Fazekas2_0001566136_082200/image/brain_high.nii.gz
+    - Fazekas2_0001566136_082200/surf/lh_low_signal_inner.white
+    - Fazekas2_0001566136_082200/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001094964_152753: missing files:
+    - Fazekas0_0001094964_152753/image/brain_high.nii.gz
+    - Fazekas0_0001094964_152753/surf/lh_low_signal_inner.white
+    - Fazekas0_0001094964_152753/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001515661_163252: missing files:
+    - Fazekas2_0001515661_163252/image/brain_high.nii.gz
+    - Fazekas2_0001515661_163252/surf/lh_low_signal_inner.white
+    - Fazekas2_0001515661_163252/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002049773_080318: missing files:
+    - Fazekas2_0002049773_080318/image/brain_high.nii.gz
+    - Fazekas2_0002049773_080318/surf/lh_low_signal_inner.white
+    - Fazekas2_0002049773_080318/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001026487_080841: missing files:
+    - Fazekas1_0001026487_080841/image/brain_high.nii.gz
+    - Fazekas1_0001026487_080841/surf/lh_low_signal_inner.white
+    - Fazekas1_0001026487_080841/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002069513_104711: missing files:
+    - Fazekas1_0002069513_104711/image/brain_high.nii.gz
+    - Fazekas1_0002069513_104711/surf/lh_low_signal_inner.white
+    - Fazekas1_0002069513_104711/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002071336_160802: missing files:
+    - Fazekas1_0002071336_160802/image/brain_high.nii.gz
+    - Fazekas1_0002071336_160802/surf/lh_low_signal_inner.white
+    - Fazekas1_0002071336_160802/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001860597_101733: missing files:
+    - Fazekas1_0001860597_101733/image/brain_high.nii.gz
+    - Fazekas1_0001860597_101733/surf/lh_low_signal_inner.white
+    - Fazekas1_0001860597_101733/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001834820_150951: missing files:
+    - Fazekas0_0001834820_150951/image/brain_high.nii.gz
+    - Fazekas0_0001834820_150951/surf/lh_low_signal_inner.white
+    - Fazekas0_0001834820_150951/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002066338_093358: missing files:
+    - Fazekas2_0002066338_093358/image/brain_high.nii.gz
+    - Fazekas2_0002066338_093358/surf/lh_low_signal_inner.white
+    - Fazekas2_0002066338_093358/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000297524_130902: missing files:
+    - Fazekas2_0000297524_130902/image/brain_high.nii.gz
+    - Fazekas2_0000297524_130902/surf/lh_low_signal_inner.white
+    - Fazekas2_0000297524_130902/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000095519_121313: missing files:
+    - Fazekas1_0000095519_121313/image/brain_high.nii.gz
+    - Fazekas1_0000095519_121313/surf/lh_low_signal_inner.white
+    - Fazekas1_0000095519_121313/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002052511_081738: missing files:
+    - Fazekas0_0002052511_081738/image/brain_high.nii.gz
+    - Fazekas0_0002052511_081738/surf/lh_low_signal_inner.white
+    - Fazekas0_0002052511_081738/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000205866_101951: missing files:
+    - Fazekas0_0000205866_101951/image/brain_high.nii.gz
+    - Fazekas0_0000205866_101951/surf/lh_low_signal_inner.white
+    - Fazekas0_0000205866_101951/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000839212_091206: missing files:
+    - Fazekas2_0000839212_091206/image/brain_high.nii.gz
+    - Fazekas2_0000839212_091206/surf/lh_low_signal_inner.white
+    - Fazekas2_0000839212_091206/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000528887_102700: missing files:
+    - Fazekas0_0000528887_102700/image/brain_high.nii.gz
+    - Fazekas0_0000528887_102700/surf/lh_low_signal_inner.white
+    - Fazekas0_0000528887_102700/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002055900_095130: missing files:
+    - Fazekas0_0002055900_095130/image/brain_high.nii.gz
+    - Fazekas0_0002055900_095130/surf/lh_low_signal_inner.white
+    - Fazekas0_0002055900_095130/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001939628_094638: missing files:
+    - Fazekas0_0001939628_094638/image/brain_high.nii.gz
+    - Fazekas0_0001939628_094638/surf/lh_low_signal_inner.white
+    - Fazekas0_0001939628_094638/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001796534_103008: missing files:
+    - Fazekas1_0001796534_103008/image/brain_high.nii.gz
+    - Fazekas1_0001796534_103008/surf/lh_low_signal_inner.white
+    - Fazekas1_0001796534_103008/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002080903_125533: missing files:
+    - Fazekas1_0002080903_125533/image/brain_high.nii.gz
+    - Fazekas1_0002080903_125533/surf/lh_low_signal_inner.white
+    - Fazekas1_0002080903_125533/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002067809_161918: missing files:
+    - Fazekas1_0002067809_161918/image/brain_high.nii.gz
+    - Fazekas1_0002067809_161918/surf/lh_low_signal_inner.white
+    - Fazekas1_0002067809_161918/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002014839_095346: missing files:
+    - Fazekas0_0002014839_095346/image/brain_high.nii.gz
+    - Fazekas0_0002014839_095346/surf/lh_low_signal_inner.white
+    - Fazekas0_0002014839_095346/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000641450_155242: missing files:
+    - Fazekas2_0000641450_155242/image/brain_high.nii.gz
+    - Fazekas2_0000641450_155242/surf/lh_low_signal_inner.white
+    - Fazekas2_0000641450_155242/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000543107_151734: missing files:
+    - Fazekas1_0000543107_151734/image/brain_high.nii.gz
+    - Fazekas1_0000543107_151734/surf/lh_low_signal_inner.white
+    - Fazekas1_0000543107_151734/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002025813_112019: missing files:
+    - Fazekas2_0002025813_112019/image/brain_high.nii.gz
+    - Fazekas2_0002025813_112019/surf/lh_low_signal_inner.white
+    - Fazekas2_0002025813_112019/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001997422_143655: missing files:
+    - Fazekas0_0001997422_143655/image/brain_high.nii.gz
+    - Fazekas0_0001997422_143655/surf/lh_low_signal_inner.white
+    - Fazekas0_0001997422_143655/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001544714_160100: missing files:
+    - Fazekas1_0001544714_160100/image/brain_high.nii.gz
+    - Fazekas1_0001544714_160100/surf/lh_low_signal_inner.white
+    - Fazekas1_0001544714_160100/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001414989_084316: missing files:
+    - Fazekas0_0001414989_084316/image/brain_high.nii.gz
+    - Fazekas0_0001414989_084316/surf/lh_low_signal_inner.white
+    - Fazekas0_0001414989_084316/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000411935_081015: missing files:
+    - Fazekas2_0000411935_081015/image/brain_high.nii.gz
+    - Fazekas2_0000411935_081015/surf/lh_low_signal_inner.white
+    - Fazekas2_0000411935_081015/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002049612_110134: missing files:
+    - Fazekas1_0002049612_110134/image/brain_high.nii.gz
+    - Fazekas1_0002049612_110134/surf/lh_low_signal_inner.white
+    - Fazekas1_0002049612_110134/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000666487_152355: missing files:
+    - Fazekas0_0000666487_152355/image/brain_high.nii.gz
+    - Fazekas0_0000666487_152355/surf/lh_low_signal_inner.white
+    - Fazekas0_0000666487_152355/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002068652_090630: missing files:
+    - Fazekas1_0002068652_090630/image/brain_high.nii.gz
+    - Fazekas1_0002068652_090630/surf/lh_low_signal_inner.white
+    - Fazekas1_0002068652_090630/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002078834_081338: missing files:
+    - Fazekas1_0002078834_081338/image/brain_high.nii.gz
+    - Fazekas1_0002078834_081338/surf/lh_low_signal_inner.white
+    - Fazekas1_0002078834_081338/surf/lh.white
+✅ Successfully loaded 0 / 191 subjects.
+⚠️ Skipping subject Fazekas1_8000668563_152143: missing files:
+    - Fazekas1_8000668563_152143/image/brain_high.nii.gz
+    - Fazekas1_8000668563_152143/surf/lh_low_signal_inner.white
+    - Fazekas1_8000668563_152143/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002011674_170442: missing files:
+    - Fazekas0_0002011674_170442/image/brain_high.nii.gz
+    - Fazekas0_0002011674_170442/surf/lh_low_signal_inner.white
+    - Fazekas0_0002011674_170442/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002071682_161520: missing files:
+    - Fazekas1_0002071682_161520/image/brain_high.nii.gz
+    - Fazekas1_0002071682_161520/surf/lh_low_signal_inner.white
+    - Fazekas1_0002071682_161520/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001794805_112233: missing files:
+    - Fazekas0_0001794805_112233/image/brain_high.nii.gz
+    - Fazekas0_0001794805_112233/surf/lh_low_signal_inner.white
+    - Fazekas0_0001794805_112233/surf/lh.white
+⚠️ Skipping subject Fazekas0_WENJU_8000679169_135007: missing files:
+    - Fazekas0_WENJU_8000679169_135007/image/brain_high.nii.gz
+    - Fazekas0_WENJU_8000679169_135007/surf/lh_low_signal_inner.white
+    - Fazekas0_WENJU_8000679169_135007/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000025440_142116: missing files:
+    - Fazekas1_0000025440_142116/image/brain_high.nii.gz
+    - Fazekas1_0000025440_142116/surf/lh_low_signal_inner.white
+    - Fazekas1_0000025440_142116/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001330707_140949: missing files:
+    - Fazekas0_0001330707_140949/image/brain_high.nii.gz
+    - Fazekas0_0001330707_140949/surf/lh_low_signal_inner.white
+    - Fazekas0_0001330707_140949/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000020065_143710: missing files:
+    - Fazekas1_0000020065_143710/image/brain_high.nii.gz
+    - Fazekas1_0000020065_143710/surf/lh_low_signal_inner.white
+    - Fazekas1_0000020065_143710/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002062570_080541: missing files:
+    - Fazekas1_0002062570_080541/image/brain_high.nii.gz
+    - Fazekas1_0002062570_080541/surf/lh_low_signal_inner.white
+    - Fazekas1_0002062570_080541/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000480636_113404: missing files:
+    - Fazekas1_0000480636_113404/image/brain_high.nii.gz
+    - Fazekas1_0000480636_113404/surf/lh_low_signal_inner.white
+    - Fazekas1_0000480636_113404/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001989413_100349: missing files:
+    - Fazekas2_0001989413_100349/image/brain_high.nii.gz
+    - Fazekas2_0001989413_100349/surf/lh_low_signal_inner.white
+    - Fazekas2_0001989413_100349/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001870629_110855: missing files:
+    - Fazekas2_0001870629_110855/image/brain_high.nii.gz
+    - Fazekas2_0001870629_110855/surf/lh_low_signal_inner.white
+    - Fazekas2_0001870629_110855/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000851483_152117: missing files:
+    - Fazekas0_0000851483_152117/image/brain_high.nii.gz
+    - Fazekas0_0000851483_152117/surf/lh_low_signal_inner.white
+    - Fazekas0_0000851483_152117/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001984892_164858: missing files:
+    - Fazekas0_0001984892_164858/image/brain_high.nii.gz
+    - Fazekas0_0001984892_164858/surf/lh_low_signal_inner.white
+    - Fazekas0_0001984892_164858/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001300956_143531: missing files:
+    - Fazekas2_0001300956_143531/image/brain_high.nii.gz
+    - Fazekas2_0001300956_143531/surf/lh_low_signal_inner.white
+    - Fazekas2_0001300956_143531/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002039057_164746: missing files:
+    - Fazekas0_0002039057_164746/image/brain_high.nii.gz
+    - Fazekas0_0002039057_164746/surf/lh_low_signal_inner.white
+    - Fazekas0_0002039057_164746/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000378469_113922: missing files:
+    - Fazekas2_0000378469_113922/image/brain_high.nii.gz
+    - Fazekas2_0000378469_113922/surf/lh_low_signal_inner.white
+    - Fazekas2_0000378469_113922/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001966864_155432: missing files:
+    - Fazekas0_0001966864_155432/image/brain_high.nii.gz
+    - Fazekas0_0001966864_155432/surf/lh_low_signal_inner.white
+    - Fazekas0_0001966864_155432/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002070749_110200: missing files:
+    - Fazekas1_0002070749_110200/image/brain_high.nii.gz
+    - Fazekas1_0002070749_110200/surf/lh_low_signal_inner.white
+    - Fazekas1_0002070749_110200/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001544261_135956: missing files:
+    - Fazekas2_0001544261_135956/image/brain_high.nii.gz
+    - Fazekas2_0001544261_135956/surf/lh_low_signal_inner.white
+    - Fazekas2_0001544261_135956/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000656461_081526: missing files:
+    - Fazekas0_0000656461_081526/image/brain_high.nii.gz
+    - Fazekas0_0000656461_081526/surf/lh_low_signal_inner.white
+    - Fazekas0_0000656461_081526/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000002220_133339: missing files:
+    - Fazekas2_0000002220_133339/image/brain_high.nii.gz
+    - Fazekas2_0000002220_133339/surf/lh_low_signal_inner.white
+    - Fazekas2_0000002220_133339/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001686096_134726: missing files:
+    - Fazekas0_0001686096_134726/image/brain_high.nii.gz
+    - Fazekas0_0001686096_134726/surf/lh_low_signal_inner.white
+    - Fazekas0_0001686096_134726/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001986787_132856: missing files:
+    - Fazekas1_0001986787_132856/image/brain_high.nii.gz
+    - Fazekas1_0001986787_132856/surf/lh_low_signal_inner.white
+    - Fazekas1_0001986787_132856/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000009637_091459: missing files:
+    - Fazekas1_0000009637_091459/image/brain_high.nii.gz
+    - Fazekas1_0000009637_091459/surf/lh_low_signal_inner.white
+    - Fazekas1_0000009637_091459/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002055579_085717: missing files:
+    - Fazekas1_0002055579_085717/image/brain_high.nii.gz
+    - Fazekas1_0002055579_085717/surf/lh_low_signal_inner.white
+    - Fazekas1_0002055579_085717/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002057163_165842: missing files:
+    - Fazekas1_0002057163_165842/image/brain_high.nii.gz
+    - Fazekas1_0002057163_165842/surf/lh_low_signal_inner.white
+    - Fazekas1_0002057163_165842/surf/lh.white
+⚠️ Skipping subject Fazekas2_0001017077_103834: missing files:
+    - Fazekas2_0001017077_103834/image/brain_high.nii.gz
+    - Fazekas2_0001017077_103834/surf/lh_low_signal_inner.white
+    - Fazekas2_0001017077_103834/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002039070_161644: missing files:
+    - Fazekas0_0002039070_161644/image/brain_high.nii.gz
+    - Fazekas0_0002039070_161644/surf/lh_low_signal_inner.white
+    - Fazekas0_0002039070_161644/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001745033_144632: missing files:
+    - Fazekas1_0001745033_144632/image/brain_high.nii.gz
+    - Fazekas1_0001745033_144632/surf/lh_low_signal_inner.white
+    - Fazekas1_0001745033_144632/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000699169_092900: missing files:
+    - Fazekas0_0000699169_092900/image/brain_high.nii.gz
+    - Fazekas0_0000699169_092900/surf/lh_low_signal_inner.white
+    - Fazekas0_0000699169_092900/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000040540_083518: missing files:
+    - Fazekas1_0000040540_083518/image/brain_high.nii.gz
+    - Fazekas1_0000040540_083518/surf/lh_low_signal_inner.white
+    - Fazekas1_0000040540_083518/surf/lh.white
+⚠️ Skipping subject Fazekas0_0001016654_144303: missing files:
+    - Fazekas0_0001016654_144303/image/brain_high.nii.gz
+    - Fazekas0_0001016654_144303/surf/lh_low_signal_inner.white
+    - Fazekas0_0001016654_144303/surf/lh.white
+⚠️ Skipping subject Fazekas1_0001552340_155253: missing files:
+    - Fazekas1_0001552340_155253/image/brain_high.nii.gz
+    - Fazekas1_0001552340_155253/surf/lh_low_signal_inner.white
+    - Fazekas1_0001552340_155253/surf/lh.white
+⚠️ Skipping subject Fazekas1_0000516589_141012: missing files:
+    - Fazekas1_0000516589_141012/image/brain_high.nii.gz
+    - Fazekas1_0000516589_141012/surf/lh_low_signal_inner.white
+    - Fazekas1_0000516589_141012/surf/lh.white
+⚠️ Skipping subject Fazekas2_0000069458_142314: missing files:
+    - Fazekas2_0000069458_142314/image/brain_high.nii.gz
+    - Fazekas2_0000069458_142314/surf/lh_low_signal_inner.white
+    - Fazekas2_0000069458_142314/surf/lh.white
+⚠️ Skipping subject Fazekas0_0000376351_114917: missing files:
+    - Fazekas0_0000376351_114917/image/brain_high.nii.gz
+    - Fazekas0_0000376351_114917/surf/lh_low_signal_inner.white
+    - Fazekas0_0000376351_114917/surf/lh.white
+⚠️ Skipping subject Fazekas2_0002018306_093619: missing files:
+    - Fazekas2_0002018306_093619/image/brain_high.nii.gz
+    - Fazekas2_0002018306_093619/surf/lh_low_signal_inner.white
+    - Fazekas2_0002018306_093619/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002010203_082003: missing files:
+    - Fazekas0_0002010203_082003/image/brain_high.nii.gz
+    - Fazekas0_0002010203_082003/surf/lh_low_signal_inner.white
+    - Fazekas0_0002010203_082003/surf/lh.white
+⚠️ Skipping subject Fazekas1_0002047997_164526: missing files:
+    - Fazekas1_0002047997_164526/image/brain_high.nii.gz
+    - Fazekas1_0002047997_164526/surf/lh_low_signal_inner.white
+    - Fazekas1_0002047997_164526/surf/lh.white
+⚠️ Skipping subject Fazekas0_0002079518_105941: missing files:
+    - Fazekas0_0002079518_105941/image/brain_high.nii.gz
+    - Fazekas0_0002079518_105941/surf/lh_low_signal_inner.white
+    - Fazekas0_0002079518_105941/surf/lh.white
+✅ Successfully loaded 0 / 41 subjects.

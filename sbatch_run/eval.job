@@ -1,0 +1,35 @@
+#!/bin/bash
+#SBATCH -J _pialnn_eval # 作业名
+#SBATCH -o _pialnn_eval_%j.o   # 标准输出文件名，包括作业ID
+#SBATCH -e _pialnn_eval_%j.e   # 标准错误文件名，包括作业ID
+#SBATCH -n 1                       # 指定core数量（例如8个）
+#SBATCH -p  bme_a10080g          #  bme_a10080g   bme_gpu   bme_a10080g  # 指定分区
+#SBATCH -N 1                       # 指定node数量（保持为1，如果任务可以在单个节点上完成）
+#SBATCH --time=120:00:00             # 最大wallclock时间
+#SBATCH --gres=gpu:1    
+
+# 加载必要的模块
+module load tools/conda/anaconda.2023.09
+
+# 激活Conda环境
+source activate mri
+
+# 设置工作目录
+WORKDIR=/home_data/home/caoshui2024/DeepLearning_BrainMLSR/PialNN/PialNN/sbatch_run
+cd $WORKDIR || exit
+
+
+code_path="/home_data/home/caoshui2024/DeepLearning_BrainMLSR/PialNN/PialNN"
+
+
+data_path="/public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces"
+save_model_path="/public_bme2/Share200T/caoshui2024/Project2_Deeplearning/Pialnn/experiment/exp_rh_outer"
+save_surf_path="/public_bme2/Share200T/caoshui2024/Project2_Deeplearning/Pialnn/experiment/exp_rh_outer/res"
+datasplit_csv_path="/home_data/home/caoshui2024/DeepLearning_BrainMLSR/CortexODE/data/subject_split_original.csv"
+
+
+python $code_path/eval.py --data_path=$data_path --hemisphere=rh --surf_type=outer  \
+       --save_model_path=$save_model_path --n_epoch 100   --save_surf_path=$save_surf_path      --datasplit_csv=$datasplit_csv_path 
+       #--save_mesh_eval=True
+
+# 只剩下rh outer了

@@ -8,6 +8,7 @@ def load_config():
     # data
     parser.add_argument('--data_path', default="./data/train/", type=str, help="path of the dataset")
     parser.add_argument('--hemisphere', default="lh", type=str, help="left or right hemisphere (lh or rh)")
+    parser.add_argument('--surf_type', default="inner", type=str, help="inner or outer of the hypointense layer (inner or outer)")
     # model
     parser.add_argument('--nc', default=128, type=int, help="num of channels")
     parser.add_argument('--K', default=5, type=int, help="kernal size")
@@ -22,10 +23,14 @@ def load_config():
     parser.add_argument('--report_training_loss', default=True, type=bool, help="if report training loss")
     parser.add_argument('--save_model', default=True, type=bool, help="if save training models")
     parser.add_argument('--save_mesh_train', default=False, type=bool, help="if save mesh during training")
+    parser.add_argument('--save_model_path', default="./data/model/", type=str, help="the model saving path")
+    parser.add_argument('--datasplit_csv', default="./data/subject_split.csv", type=str, help="path for data split csv")
     # evaluation
     parser.add_argument('--save_mesh_eval', default=False, type=bool, help="if save mesh during evaluation")
     parser.add_argument('--n_test_pts', default=150000, type=int, help="num of points sampled for evaluation")
+    parser.add_argument('--save_surf_path', default="./data/model/", type=str, help="保存eval的曲面的路径")
 
+    
     config = parser.parse_args()
 
     return config

@@ -1,0 +1,190 @@
+----------------------------
+Start loading dataset ...
+191 train subjects, 41 valid subjects
+lh, outer
+load dataset ...
+⚠️ Skipping subject Fazekas2_0000042505_104252: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000042505_104252/surf/lh_low_signal_outer.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0000042505_104252/surf/lh.pial
+⚠️ Skipping subject Fazekas1_0001298153_164754: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas1_0001298153_164754/surf/lh_low_signal_outer.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas1_0001298153_164754/surf/lh.pial
+⚠️ Skipping subject Fazekas2_0002044211_132049: missing files:
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0002044211_132049/surf/lh_low_signal_outer.white
+    - /public_bme2/bme-dgshen/caoshui2024/JM-pipeline-original/Step04_sMRI_Signal_Surfaces/Fazekas2_0002044211_132049/surf/lh.pial
+✅ Successfully loaded 188 / 191 subjects.
+✅ Successfully loaded 41 / 41 subjects.
+----------------------------
+Start loading model ...
+Finish loading model
+----------------------------
+Start training 100 epochs ...
+Epoch:0, training loss:0.034583395317276104
+----------------------------
+Start validation ...
+Validation error:0.034583395317276104
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:1, training loss:0.028349107369146448
+Epoch:2, training loss:0.027008213231617464
+Epoch:3, training loss:0.026007405165186587
+Epoch:4, training loss:0.025405888009737147
+Epoch:5, training loss:0.025011699339573052
+Epoch:6, training loss:0.0246379588770264
+Epoch:7, training loss:0.02436817380936539
+Epoch:8, training loss:0.024140725694993075
+Epoch:9, training loss:0.023867055575581306
+Epoch:10, training loss:0.023594379236802777
+----------------------------
+Start validation ...
+Validation error:0.023594379236802777
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:11, training loss:0.023457369648237178
+Epoch:12, training loss:0.023247631088374777
+Epoch:13, training loss:0.02313927466921667
+Epoch:14, training loss:0.022897130096370868
+Epoch:15, training loss:0.022739569171074222
+Epoch:16, training loss:0.022634807924561677
+Epoch:17, training loss:0.02259824736578826
+Epoch:18, training loss:0.022485611019061602
+Epoch:19, training loss:0.022354870098345775
+Epoch:20, training loss:0.022182675643249394
+----------------------------
+Start validation ...
+Validation error:0.022182675643249394
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:21, training loss:0.02206438905658557
+Epoch:22, training loss:0.021989532255944102
+Epoch:23, training loss:0.021993486488119086
+Epoch:24, training loss:0.021791766387747324
+Epoch:25, training loss:0.02173184860557159
+Epoch:26, training loss:0.021574706953771887
+Epoch:27, training loss:0.02166944077892348
+Epoch:28, training loss:0.021591833931334476
+Epoch:29, training loss:0.021438464760146242
+Epoch:30, training loss:0.021395446816855606
+----------------------------
+Start validation ...
+Validation error:0.021395446816855606
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:31, training loss:0.021625493073518923
+Epoch:32, training loss:0.02133720886814309
+Epoch:33, training loss:0.021179973707593818
+Epoch:34, training loss:0.021208276243959653
+Epoch:35, training loss:0.021129454768441143
+Epoch:36, training loss:0.021012703967379764
+Epoch:37, training loss:0.021230835477484666
+Epoch:38, training loss:0.0210143131788503
+Epoch:39, training loss:0.02091769398031558
+Epoch:40, training loss:0.020934157108174676
+----------------------------
+Start validation ...
+Validation error:0.020934157108174676
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:41, training loss:0.020884187599802588
+Epoch:42, training loss:0.02079744807920082
+Epoch:43, training loss:0.02083233729539875
+Epoch:44, training loss:0.020716542526683274
+Epoch:45, training loss:0.020601991420373954
+Epoch:46, training loss:0.020613118986341546
+Epoch:47, training loss:0.02066262432948706
+Epoch:48, training loss:0.02059032792284926
+Epoch:49, training loss:0.020581200639618203
+Epoch:50, training loss:0.020560553218138978
+----------------------------
+Start validation ...
+Validation error:0.020560553218138978
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:51, training loss:0.020508453150854467
+Epoch:52, training loss:0.020469910509765467
+Epoch:53, training loss:0.02052345045128877
+Epoch:54, training loss:0.020425313885541672
+Epoch:55, training loss:0.020351071916322443
+Epoch:56, training loss:0.020331820478028756
+Epoch:57, training loss:0.020254803999782876
+Epoch:58, training loss:0.020296207837205617
+Epoch:59, training loss:0.02033875896991726
+Epoch:60, training loss:0.02026305457656371
+----------------------------
+Start validation ...
+Validation error:0.02026305457656371
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:61, training loss:0.02011963372376371
+Epoch:62, training loss:0.020187705755233765
+Epoch:63, training loss:0.020181865575029812
+Epoch:64, training loss:0.020100379471686927
+Epoch:65, training loss:0.020092592426040706
+Epoch:66, training loss:0.020092913984974967
+Epoch:67, training loss:0.020037850478981087
+Epoch:68, training loss:0.020053051545859336
+Epoch:69, training loss:0.019938801276556988
+Epoch:70, training loss:0.02002924753531338
+----------------------------
+Start validation ...
+Validation error:0.02002924753531338
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:71, training loss:0.02004033644148644
+Epoch:72, training loss:0.019918955263107063
+Epoch:73, training loss:0.01987567047112958
+Epoch:74, training loss:0.019956604206062694
+Epoch:75, training loss:0.01987932658595766
+Epoch:76, training loss:0.01993460011014596
+Epoch:77, training loss:0.019925970153169745
+Epoch:78, training loss:0.019925963633911723
+Epoch:79, training loss:0.01981942503257318
+Epoch:80, training loss:0.019798113161975398
+----------------------------
+Start validation ...
+Validation error:0.019798113161975398
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:81, training loss:0.019794529680400453
+Epoch:82, training loss:0.019718004960289345
+Epoch:83, training loss:0.01972988933483337
+Epoch:84, training loss:0.01985259169831555
+Epoch:85, training loss:0.01977719286298181
+Epoch:86, training loss:0.019807176996379138
+Epoch:87, training loss:0.019634345135195776
+Epoch:88, training loss:0.019649147675273582
+Epoch:89, training loss:0.019757788920616533
+Epoch:90, training loss:0.019762807292863727
+----------------------------
+Start validation ...
+Validation error:0.019762807292863727
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Epoch:91, training loss:0.019626777728108016
+Epoch:92, training loss:0.019596038267333457
+Epoch:93, training loss:0.019675019439904295
+Epoch:94, training loss:0.019537161079611867
+Epoch:95, training loss:0.019586628917208377
+Epoch:96, training loss:0.01952424631057743
+Epoch:97, training loss:0.019509467846178945
+Epoch:98, training loss:0.019563462263210974
+Epoch:99, training loss:0.019592232496893788
+Epoch:100, training loss:0.019408679022354648
+----------------------------
+Start validation ...
+Validation error:0.019408679022354648
+Save model checkpoints ... 
+Finish validation.
+----------------------------
+Finish training.
+----------------------------

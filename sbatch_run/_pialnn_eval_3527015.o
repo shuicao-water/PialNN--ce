@@ -1,0 +1,16 @@
+----------------------------
+Start loading dataset ...
+42 test subjects
+load dataset ...
+✅ Successfully loaded 42 / 42 subjects.
+----------------------------
+Start loading model ...
+Finish loading model
+----------------------------
+Start evaluation ...
+rh, inner
+CD: Mean=0.34127717851292266, Std=0.020806445890857846
+AD: Mean=0.2747319109668324, Std=0.026625596251083784
+HD: Mean=0.6421439159571638, Std=0.09934737276778131
+Finish evaluation.
+----------------------------
